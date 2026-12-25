@@ -1,0 +1,35 @@
+// @license
+// Copyright (c) ggsuite
+//
+// Use of this source code is governed by terms that can be
+// found in the LICENSE file in the root of this package.
+
+{
+  // The package name, as declared in pubspec.yaml / package.json.
+  "name": "gg_shell_test",
+
+  // 1-2 sentence summary about this repo.
+  "summary": "Test helpers for apps on gg_shell: a shell around one module, screen sizes, finders and gestures by node path, the semantics as text.",
+
+  // 1-3 bullet points: the problem space.
+  "domain": [
+    "show a module alone: testShell, showShell, TestScreen, TestLook",
+    "finders and gestures by node path and action id: shellNode, shellAction, tapNode, dragNode, enterTextAt",
+    "checks: hasNoUiErrors for the UI tree, semanticsText for what a screen reader finds",
+  ],
+
+  // The repos this one depends on and the repos depending on it.
+  // Keep the reason or the API behind each entry, not just the name.
+  "interfaces": {
+    // "<repo-a>": "why / API"
+    "uses": {
+      "gg_shell": "ShellRuntime, ShellApp, ShellLook, AppModule, ElementControl, missingInLook",
+      "gg_shell_core": "UiCheck, ShellTexts, UiNode, UiControl, elementsOf",
+      "gg_tree": "Tree: UI tree and inputs of a module",
+      "gg_json": "Json, the type of all data in the UI tree",
+    },
+
+    // "<repo-b>": "why / API"
+    "usedBy": {},
+  },
+}
