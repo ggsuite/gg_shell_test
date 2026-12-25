@@ -8,4 +8,10 @@
 /// finders and gestures by node path, the semantics as text.
 library;
 
-export 'src/gg_shell_test.dart';
+export 'src/has_no_ui_errors.dart';
+export 'src/semantics_text.dart';
+export 'src/shell_finders.dart';
+export 'src/shell_gestures.dart';
+export 'src/show_shell.dart';
+export 'src/test_look.dart';
+export 'src/test_shell.dart';

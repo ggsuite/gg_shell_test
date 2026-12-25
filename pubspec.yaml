@@ -1,6 +1,6 @@
 name: gg_shell_test
 description: "Test helpers for apps on gg_shell: a shell around one module, screen sizes, finders and gestures by node path, the semantics as text."
-version: 0.0.1
+version: 1.0.0
 repository: https://github.com/ggsuite/gg_shell_test.git
 
 environment:
@@ -9,10 +9,14 @@ environment:
 dependencies:
   flutter:
     sdk: flutter
+  flutter_test:
+    sdk: flutter
+  gg_json: ^4.3.0
+  gg_shell: ^1.0.0
+  gg_shell_core: ^1.1.0
+  gg_tree: ^2.9.0
 
 dev_dependencies:
   dna_ggsuite: ^3.0.0
   flutter_lints: ^6.0.0
-  flutter_test:
-    sdk: flutter
   helix: ^1.19.0
