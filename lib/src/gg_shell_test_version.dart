@@ -9,4 +9,4 @@
 // coverage:ignore-file
 
 /// The version of the `gg_shell_test` package.
-const String ggShellTestVersion = '0.0.1';
+const String ggShellTestVersion = '1.0.0';
